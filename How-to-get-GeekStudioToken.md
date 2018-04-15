@@ -64,7 +64,7 @@ Main Network → Ropsten Test Net に変更
 
 あとは送金を待つのみ！
 
-吉野が送金するので、ウォレットのアドレスを吉野に送ってくれたら、GeekStudioTokenを送ります！
+GeekStudioのウォレットから送金するので、ウォレットのアドレスをGeekStudioのスラックに送ってくれたら、GeekStudioTokenを送ります！
 
 ウォレットのアドレスは以下の「Copy Address to Clipboard」からとれます。
 
