@@ -11,7 +11,7 @@
 There are 2 ways to send ERC20 token to someone.
 
 ```
-@tiperc20 tip @some_slack_account_name
+@tipgst tip @some_slack_account_name
 ```
 
 or
