@@ -8,7 +8,8 @@
 ```
 
 ### Send ERC20 Token
-There are 2 ways to send ERC20 token to someone.
+There are 2 ways to send GeekStudioToken to someone.
+But you cannot send GST from your wallet. GST is sent from mother wallet. 
 
 ```
 @tipgst tip @some_slack_account_name
